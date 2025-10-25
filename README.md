@@ -12,14 +12,6 @@ I lead BitLab, where we specialise in delivering **end-to-end digital services f
 
 Our differentiators? *Local support, rapid delivery, deep customisation and AI-enabled workflows.*
 
-## 🔧 My GitHub Projects  
-Here are some of the repositories I’m proud of:  
-- [random-ad-rotator](https://github.com/BitLab-LK/random-ad-rotator) — WordPress plugin for rotating ad images  
-- [default_discount_type](https://github.com/chavindu/default_discount_type) — Custom module for Perfex CRM  
-- [LAUGFS-Email-Signature-Generator](https://github.com/chavindu/LAUGFS-Email-Signature-Generator) — Typescript-based email signature tool  
-- [vinciere-studio](https://github.com/chavindu/vinciere-studio) — Front-end project for my eCommerce brand *Vinciere*  
-- …and many more smaller utilities, tools, and experiments.
-
 Feel free to explore my repositories for code snippets, plugins, and open-source tools. I regularly publish new projects and contributions.
 
 ## 🧠 Skills & Technologies  
